@@ -1,0 +1,5 @@
+{
+  "name": "Skyzu",
+  "description": "Web console for the Skyzu (Strato/Skyline) Nintendo Switch emulator featuring ROM header inspection, interactive emulation testbed, Adrenotools/GPU & Audio Core settings, and controller mapping.",
+  "requestFramePermissions": []
+}
